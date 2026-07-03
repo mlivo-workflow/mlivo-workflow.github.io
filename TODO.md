@@ -1,10 +1,10 @@
 # TODO — mlivo-workflow.com
 
-## Rechtlich verpflichtend (bitte selbst ausfüllen)
-- [ ] `impressum.html`: Straße, PLZ/Ort, ggf. Telefon, UID, Gewerbedaten, WKO, Gewerbebehörde eintragen (Felder mit `[…]`)
-- [ ] `datenschutz.html`: Adresse des Verantwortlichen eintragen (Feld mit `[…]`)
+## Rechtlich (Rest)
+- [ ] `impressum.html`: UID, Gewerbeberechtigung, WKO-Mitgliedschaft, Gewerbebehörde eintragen oder Zeilen entfernen (Felder mit `[…]`)
+- [x] Adresse & Telefon in Impressum/Datenschutz eingetragen (03.07.2026)
 
-## Kontaktformular (FormSubmit)
+## Kontaktformular (FormSubmit) — WICHTIG
 - [ ] Erste Test-Nachricht über das Formular senden → FormSubmit schickt einmalig eine Aktivierungs-Mail an mlivo.office@gmail.com → Link bestätigen. Erst danach werden Anfragen zugestellt.
 
 ## Optional

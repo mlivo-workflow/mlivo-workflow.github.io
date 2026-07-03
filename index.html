@@ -7,6 +7,10 @@
   <meta name="description" content="Mlivo Workflow automatisiert technische Prozesse im Anlagenbau – mit Engineering-Wissen statt nur Software. Excel- &amp; Datenautomatisierung, KI-Workflows und Business-Websites. Gegründet von Ing. Alen Mlivo, Österreich." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://mlivo-workflow.com/" />
+  <link rel="alternate" hreflang="de" href="https://mlivo-workflow.com/" />
+  <link rel="alternate" hreflang="en" href="https://mlivo-workflow.com/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://mlivo-workflow.com/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -16,7 +20,7 @@
   <meta property="og:locale" content="de_AT" />
 
   <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Mlivo Workflow – Prozessautomatisierung &amp; KI für Anlagenbau" />
   <meta name="twitter:description" content="Technische Prozessoptimierung und intelligente Automatisierung mit echtem Engineering-Hintergrund." />
 
@@ -273,7 +277,7 @@
         <div>
           <div class="stat">Stunden&nbsp;→&nbsp;Minuten<small>Beispiel: wiederkehrendes Excel-Reporting</small></div>
         </div>
-        <p class="rtext">Manuelle, fehleranfällige Routinen werden zu verlässlichen, automatisierten Abläufen. Das Ergebnis: weniger Fehler, reproduzierbare Resultate und spürbar mehr Zeit für die eigentliche Ingenieursarbeit. <em>(Platzhalter – gerne durch ein echtes Projektbeispiel ersetzen.)</em></p>
+        <p class="rtext">Manuelle, fehleranfällige Routinen werden zu verlässlichen, automatisierten Abläufen. Beispiel aus der Praxis: standardisierte Excel-Berechnungstools für Druckverlust, Pumpenauslegung, Wärmetauscher und Rohrleitungsstatik – einmal sauber aufgebaut, liefern sie reproduzierbare Ergebnisse statt fehleranfälliger Einzeldateien. Mehr Zeit für die eigentliche Ingenieursarbeit.</p>
       </div>
     </div>
   </section>
@@ -302,7 +306,12 @@
         <div>
           <h2>Lassen Sie uns sprechen</h2>
           <p style="color:var(--muted)">Sie möchten Ihre Prozesse automatisieren oder digital optimieren? Kontaktieren Sie mich für ein unverbindliches Erstgespräch.</p>
-          <form action="#" method="post" novalidate>
+          <div id="form-success" style="display:none;background:#e6f6ee;border:1px solid #2a9d8f;border-radius:10px;padding:14px 16px;margin-bottom:16px;color:#1a2a3a"><b>Danke für Ihre Nachricht!</b> Ich melde mich in der Regel innerhalb von 24 Stunden.</div>
+          <form action="https://formsubmit.co/mlivo.office@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Neue Anfrage über mlivo-workflow.com" />
+            <input type="hidden" name="_next" value="https://mlivo-workflow.com/?sent=1#kontakt" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
             <div class="row">
               <div><label for="vorname">Name</label><input id="vorname" name="vorname" type="text" autocomplete="given-name" /></div>
               <div><label for="nachname">Nachname</label><input id="nachname" name="nachname" type="text" autocomplete="family-name" /></div>
@@ -346,6 +355,11 @@
     </div>
   </footer>
 
-  <script>document.getElementById('jahr').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('jahr').textContent = new Date().getFullYear();
+    if (new URLSearchParams(location.search).get('sent') === '1') {
+      document.getElementById('form-success').style.display = 'block';
+    }
+  </script>
 </body>
 </html>

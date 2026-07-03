@@ -9,13 +9,15 @@
   <link rel="canonical" href="https://mlivo-workflow.com/en/" />
   <link rel="alternate" hreflang="de" href="https://mlivo-workflow.com/" />
   <link rel="alternate" hreflang="en" href="https://mlivo-workflow.com/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://mlivo-workflow.com/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Mlivo Workflow – Process Automation &amp; AI for Plant Engineering" />
   <meta property="og:description" content="Technical process optimization and intelligent automation – with a real engineering background. Austria, online &amp; on-site." />
   <meta property="og:url" content="https://mlivo-workflow.com/en/" />
   <meta property="og:locale" content="en_US" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Mlivo Workflow – Process Automation &amp; AI for Plant Engineering" />
   <meta name="twitter:description" content="Technical process optimization and intelligent automation with a real engineering background." />
 
@@ -227,7 +229,7 @@
         <div>
           <div class="stat">Hours&nbsp;→&nbsp;Minutes<small>Example: recurring Excel reporting</small></div>
         </div>
-        <p class="rtext">Manual, error-prone routines become reliable, automated workflows. The result: fewer errors, reproducible results and noticeably more time for the actual engineering work. <em>(Placeholder – feel free to replace with a real project example.)</em></p>
+        <p class="rtext">Manual, error-prone routines become reliable, automated workflows. A real-world example: standardized Excel calculation tools for pressure drop, pump sizing, heat exchangers and piping statics – built once, they deliver reproducible results instead of error-prone one-off files. More time for the actual engineering work.</p>
       </div>
     </div>
   </section>
@@ -254,7 +256,12 @@
         <div>
           <h2>Let's talk</h2>
           <p style="color:var(--muted)">Would you like to automate or digitally optimize your processes? Contact me for a free, no-obligation initial consultation.</p>
-          <form action="#" method="post" novalidate>
+          <div id="form-success" style="display:none;background:#e6f6ee;border:1px solid #2a9d8f;border-radius:10px;padding:14px 16px;margin-bottom:16px;color:#1a2a3a"><b>Thank you for your message!</b> I usually reply within 24 hours.</div>
+          <form action="https://formsubmit.co/mlivo.office@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New inquiry via mlivo-workflow.com/en" />
+            <input type="hidden" name="_next" value="https://mlivo-workflow.com/en/?sent=1#kontakt" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
             <div class="row">
               <div><label for="firstname">First name</label><input id="firstname" name="firstname" type="text" autocomplete="given-name" /></div>
               <div><label for="lastname">Last name</label><input id="lastname" name="lastname" type="text" autocomplete="family-name" /></div>
@@ -298,7 +305,12 @@
     </div>
   </footer>
 
-  <script>document.getElementById('jahr').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('jahr').textContent = new Date().getFullYear();
+    if (new URLSearchParams(location.search).get('sent') === '1') {
+      document.getElementById('form-success').style.display = 'block';
+    }
+  </script>
 </body>
 </html>
 

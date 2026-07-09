@@ -79,7 +79,8 @@
     /* Header */
     header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
     .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
-    .brand{font-weight:700;letter-spacing:.2px;color:var(--ink);font-size:1.1rem}
+    .brand{font-weight:700;letter-spacing:.2px;color:var(--ink);font-size:1.1rem;cursor:pointer}
+    .brand:hover{text-decoration:none;opacity:.85}
     .brand span{color:var(--accent)}
     .lang{display:inline-flex;gap:6px;font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
     .lang a{color:var(--muted)}
@@ -170,9 +171,9 @@
 
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <header class="nav">
+  <header class="nav" id="top">
     <div class="wrap nav-inner">
-      <div class="brand">Mlivo<span>Workflow</span></div>
+      <a href="#top" class="brand" aria-label="Zum Seitenanfang">Mlivo<span>Workflow</span></a>
       <nav class="nav-links">
         <a href="#leistungen">Leistungen</a>
         <a href="#pakete">Pakete</a>

@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://mlivo-workflow.com/sitemap.xml
+Disallow:

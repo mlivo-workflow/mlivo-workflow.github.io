@@ -50,7 +50,8 @@
     .scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;background:linear-gradient(90deg,var(--accent),var(--accent-2));box-shadow:0 0 8px rgba(42,157,143,.55);border-radius:0 2px 2px 0;transition:width .1s ease-out;will-change:width}
     header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
     .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
-    .brand{font-weight:700;letter-spacing:.2px;color:var(--ink);font-size:1.1rem}
+    .brand{font-weight:700;letter-spacing:.2px;color:var(--ink);font-size:1.1rem;cursor:pointer}
+    .brand:hover{text-decoration:none;opacity:.85}
     .brand span{color:var(--accent)}
     .nav-links{display:flex;gap:22px;align-items:center}
     .nav-links a{color:var(--muted);font-size:.95rem}
@@ -125,9 +126,9 @@
 
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <header class="nav">
+  <header class="nav" id="top">
     <div class="wrap nav-inner">
-      <div class="brand">Mlivo<span>Workflow</span></div>
+      <a href="#top" class="brand" aria-label="Back to top">Mlivo<span>Workflow</span></a>
       <nav class="nav-links">
         <a href="#leistungen">Services</a>
         <a href="#pakete">Packages</a>
